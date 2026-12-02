@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="College information, programs and student contact page.">
+  <title>Campus Connect - College Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero { background: linear-gradient(120deg, #17365d, #3976a8); color: white; }
+    .section-space { padding-top: 3rem; padding-bottom: 3rem; }
+    footer { background: #172536; color: white; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Campus Connect</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false"
+        aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="hero text-center p-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Welcome to Campus Connect</h1>
+      <p class="lead">Learn, explore and build your future.</p>
+      <a class="btn btn-light" href="#programs">Explore Programs</a>
+    </div>
+  </header>
+  <main>
+    <section id="about" class="container section-space">
+      <h2>About Our College</h2>
+      <p>Our campus supports learning, innovation, teamwork and practical education.</p>
+    </section>
+    <section id="programs" class="bg-light section-space">
+      <div class="container">
+        <h2 class="mb-4">Academic Programs</h2>
+        <div class="row g-3">
+          <div class="col-12 col-md-4"><article class="card h-100">
+            <div class="card-body"><h3 class="h5">Computer Science</h3>
+              <p>Programming, software and web technologies.</p></div></article></div>
+          <div class="col-12 col-md-4"><article class="card h-100">
+            <div class="card-body"><h3 class="h5">Electronics</h3>
+              <p>Electronics, systems and communication.</p></div></article></div>
+          <div class="col-12 col-md-4"><article class="card h-100">
+            <div class="card-body"><h3 class="h5">Mechanical</h3>
+              <p>Design, manufacturing and engineering.</p></div></article></div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="container section-space">
+      <h2>Contact Us</h2>
+      <form class="row g-3" onsubmit="showMessage(event)">
+        <div class="col-12 col-md-6">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-control" id="name" name="name" required>
+        </div>
+        <div class="col-12 col-md-6">
+          <label class="form-label" for="email">Email</label>
+          <input class="form-control" id="email" name="email" type="email" required>
+        </div>
+        <div class="col-12">
+          <label class="form-label" for="message">Message</label>
+          <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+        </div>
+        <div class="col-12"><button class="btn btn-primary" type="submit">Submit</button></div>
+      </form>
+      <p id="feedback" class="mt-3 text-success" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer class="text-center p-3"><p class="mb-0">Campus Connect | College Website Mini Project</p></footer>
+  <script>
+    function showMessage(event) {
+      event.preventDefault();
+      document.getElementById("feedback").textContent =
+        "Thank you. This demonstration form has been submitted.";
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <section class="container"><h2>About This Mini Project</h2><p>This sample project combines a responsive layout, semantic sections, navigation, cards and a registration form.</p><div class="row"><article class="col-md-6"><h3>Features</h3><ul><li>Responsive page layout</li><li>Accessible navigation and labels</li><li>Interactive form feedback</li><li>Consistent visual components</li></ul></article><aside class="col-md-6"><h3>Project Checklist</h3><p>Test the page at desktop and mobile sizes, verify links, inspect the console, and confirm that all assets load.</p></aside></div></section>
+</body>
+</html>
