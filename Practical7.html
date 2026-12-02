@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated Registration</title>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form>
+    <label for="fullName">Full Name:</label>
+    <input id="fullName" name="fullName" type="text"
+           required minlength="3" maxlength="40"
+           pattern="[A-Za-z ]+" title="Use letters and spaces only"><br><br>
+    <label for="mail">Email:</label>
+    <input id="mail" name="mail" type="email" required><br><br>
+    <label for="phone">Mobile Number:</label>
+    <input id="phone" name="phone" type="tel"
+           pattern="[0-9]{10}" required
+           title="Enter exactly 10 digits"><br><br>
+    <label for="age">Age:</label>
+    <input id="age" name="age" type="number" min="16" max="30" required><br><br>
+    <label for="password">Password:</label>
+    <input id="password" name="password" type="password"
+           minlength="8" maxlength="20" required><br><br>
+    <label for="joining">Joining date:</label>
+    <input id="joining" name="joining" type="date" required><br><br>
+    <button type="submit">Register</button>
+  </form>
+
+  <label for="confirmEmail">Confirm Email:</label>
+  <input id="confirmEmail" type="email" required><br><br>
+  <label for="website">Portfolio URL (optional):</label>
+  <input id="website" type="url" placeholder="https://example.com"><br><br>
+  <label for="terms"><input id="terms" type="checkbox" required> I agree to the registration terms</label><br><br>
+  <p><small>All required fields must be completed using the specified format.</small></p>
+</body>
+</html>
