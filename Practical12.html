@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; } /* element */
+    .card { background: #eef4ff; padding: 16px; } /* class */
+    #student-name { color: navy; } /* ID */
+    input[type="email"] { border: 2px solid teal; } /* attribute */
+    .card p { line-height: 1.6; } /* combined/descendant */
+    p { color: #444; }
+    .highlight { color: darkgreen; }
+    #student-name { font-size: 28px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 id="student-name">Student Profile</h1>
+    <p class="highlight">First-year Computer Science student</p>
+    <p>Interested in programming and web development.</p>
+    <label for="email">Email:</label>
+    <input type="email" id="email" value="student@example.com">
+  </div>
+
+  <h2>Selector Demonstration</h2>
+  <p class="highlight">This paragraph uses a reusable class selector.</p>
+  <p id="special-note">This element has a unique ID selector.</p>
+  <label for="phone">Phone:</label><input type="tel" id="phone" value="9876543210">
+  <p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors" target="_blank" rel="noopener">Learn about CSS selectors</a></p>
+</body>
+</html>

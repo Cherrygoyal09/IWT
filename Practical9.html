@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+    header, footer { background: #17365d; color: white; padding: 18px; }
+    nav { background: #eaf0f7; padding: 12px; }
+    nav a { margin-right: 18px; }
+    main { max-width: 850px; margin: 24px auto; padding: 0 16px; }
+    label { display: block; margin-top: 12px; }
+    input, button { padding: 9px; margin-top: 5px; }
+    button { cursor: pointer; }
+    #feedback { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header><h1>Student Portal</h1></header>
+  <nav aria-label="Portal navigation">
+    <a href="#dashboard">Dashboard</a><a href="#request">Help Request</a>
+  </nav>
+  <main>
+    <section id="dashboard">
+      <h2>Welcome, Student</h2>
+      <p>View announcements and submit your queries here.</p>
+      <button type="button" onclick="showNotice()">View Notice</button>
+      <p id="notice" aria-live="polite"></p>
+    </section>
+    <section id="request">
+      <h2>Submit a Help Request</h2>
+      <form onsubmit="sendRequest(event)">
+        <label for="student">Student Name</label>
+        <input id="student" required>
+        <label for="query">Your Query</label>
+        <input id="query" required>
+        <button type="submit">Send Request</button>
+      </form>
+      <p id="feedback" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><p>Student Support Portal</p></footer>
+  <script>
+    function showNotice() {
+      document.getElementById("notice").textContent =
+        "Check the notice board for the latest updates.";
+    }
+    function sendRequest(event) {
+      event.preventDefault();
+      document.getElementById("feedback").textContent =
+        "Your request has been recorded in this demo.";
+    }
+  </script>
+
+  <section id="services"><h2>Student Services</h2>
+    <article><h3>Academic Support</h3><p>Find help with coursework, schedules and academic queries.</p></article>
+    <article><h3>Campus Updates</h3><p>Review important notices and upcoming student activities.</p></article>
+  </section>
+  <section><h2>Quick Actions</h2><button type="button" onclick="showNotice()">Show Latest Notice</button>
+    <button type="button" onclick="document.getElementById('student').focus()">Focus Name Field</button></section>
+</body>
+</html>
