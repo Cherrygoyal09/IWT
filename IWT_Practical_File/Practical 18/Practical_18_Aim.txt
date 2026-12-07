@@ -1,0 +1,43 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 18
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Develop a web page layout using Bootstrap Grid System and Utility Classes
+
+AIM
+---
+To create a webpage layout using the Bootstrap grid system and utility classes.
+
+THEORY
+------
+Bootstrap is a front-end CSS framework. Its grid system uses containers, rows and columns.
+Responsive column classes control layout at breakpoints. Utility classes provide ready-made
+spacing, color, display, alignment and typography styles. This example uses Bootstrap 5 via
+its CDN.
+
+PROCEDURE
+---------
+Save as bootstrap-grid.html. An internet connection is required to load Bootstrap from the
+CDN.
+
+CODE EXPLANATION
+----------------
+Bootstrap's grid is based on containers, rows and columns. Container provides a responsive
+content width, row arranges columns, and grid classes determine how much width each column
+occupies at different breakpoints. Utility classes provide ready-made padding, colors,
+alignment and text styling. The CDN links load Bootstrap from the internet, so a connection
+is needed for framework styling.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_18.html
+
+HOW TO RUN
+----------
+Open Practical_18.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+Bootstrap is loaded from a CDN, so an internet connection is required.

@@ -1,0 +1,44 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 8
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Prepare an online college course webpage using meta tags, favicon, page title, semantic
+elements, headings and basic SEO practices
+
+AIM
+---
+To create a course webpage using appropriate metadata, favicon, title, semantic elements,
+headings and basic search-engine optimization practices.
+
+THEORY
+------
+The title element defines the browser-tab title. Meta description summarizes the page.
+Viewport metadata supports responsive rendering. A favicon identifies the website in browser
+UI. Semantic headings and meaningful content help users and search engines understand page
+structure.
+
+PROCEDURE
+---------
+Save as course-info.html. Add a small icon file named favicon.png to the same folder.
+
+CODE EXPLANATION
+----------------
+Metadata describes the page to browsers and search engines. Charset defines character
+encoding, viewport supports mobile layout, description provides a page summary, keywords
+lists related terms, and author identifies the content creator. Title appears in the browser
+tab and link previews. The favicon link associates a small site icon. Semantic sections and
+meaningful headings improve the page's structure and discoverability.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_8.html
+  - favicon.png  (sample placeholder file - replace with your own)
+
+HOW TO RUN
+----------
+Open Practical_8.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

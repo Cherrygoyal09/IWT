@@ -1,0 +1,44 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 19
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms,
+buttons, cards and grid components
+
+AIM
+---
+To build a student portal interface using Bootstrap navbar, responsive navigation, forms,
+buttons, cards and grid components.
+
+THEORY
+------
+Bootstrap provides prebuilt responsive components. navbar-expand-lg changes the navbar
+layout at the large breakpoint; navbar-toggler controls the collapsed menu. Bootstrap form,
+button, card and grid classes provide consistent styling. The sample form is a front-end
+demonstration and does not store data.
+
+PROCEDURE
+---------
+Save as bootstrap-portal.html. Internet access is required for Bootstrap CDN resources.
+
+CODE EXPLANATION
+----------------
+Bootstrap components and utilities speed up interface development. The navbar provides
+responsive navigation and collapses on smaller screens; cards present content in consistent
+blocks; buttons provide actions; and form classes improve the appearance of inputs. The grid
+organizes the portal content. Bootstrap's JavaScript bundle enables interactive components
+such as the collapsed navigation toggle.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_19.html
+
+HOW TO RUN
+----------
+Open Practical_19.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+Bootstrap is loaded from a CDN, so an internet connection is required.

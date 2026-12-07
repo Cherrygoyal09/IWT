@@ -1,0 +1,43 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 7
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Enhance the student registration form by implementing HTML5 validation
+
+AIM
+---
+To apply HTML5 form validation using required, pattern, min, max, minlength, maxlength,
+email and other suitable attributes.
+
+THEORY
+------
+HTML5 validation attributes let the browser check user input before form submission.
+required prevents an empty value, type=email checks email syntax, minlength/maxlength
+constrain text length, min/max constrain numeric or date values and pattern checks a value
+against a regular expression.
+
+PROCEDURE
+---------
+Save as validated-registration.html. Try submitting the form with empty or invalid values.
+
+CODE EXPLANATION
+----------------
+This version adds browser-side validation. Required prevents empty fields, minlength and
+maxlength set character limits, pattern checks the input against a regular expression,
+type=email checks email syntax, min and max restrict numeric values, and title provides a
+hint for pattern errors. The browser displays validation feedback before submission when a
+field is invalid. These checks improve usability but do not replace server-side validation
+in a real application.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_7.html
+
+HOW TO RUN
+----------
+Open Practical_7.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

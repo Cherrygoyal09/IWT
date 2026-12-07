@@ -1,0 +1,42 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 3
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Build a department webpage using semantic HTML5 elements
+
+AIM
+---
+To design a department webpage using semantic elements such as header, nav, section,
+article, aside and footer.
+
+THEORY
+------
+Semantic HTML elements describe the purpose of page regions. header introduces a page or
+section, nav contains navigation links, main/section group content, article contains
+independent content, aside contains related information and footer contains closing
+information.
+
+PROCEDURE
+---------
+Save the code as department.html and open it in a browser.
+
+CODE EXPLANATION
+----------------
+Semantic elements make the page structure meaningful instead of relying only on generic
+containers. Header introduces the department, nav provides page navigation, main groups the
+central content, section organizes topics, article contains a self-contained program or
+description, aside displays related announcements, and footer provides closing information.
+The fragment links use IDs to jump to the corresponding sections.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_3.html
+
+HOW TO RUN
+----------
+Open Practical_3.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

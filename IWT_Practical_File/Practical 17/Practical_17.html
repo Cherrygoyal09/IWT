@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Effects</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 30px; }
+    .card {
+      width: 220px; padding: 25px; background: #eaf2ff;
+      border-radius: 12px; transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover { transform: translateY(-8px) scale(1.03); box-shadow: 0 8px 20px #999; }
+    button { padding: 12px 20px; transition: background-color 0.3s ease; }
+    button:hover { background: #b9d7ff; transform: rotate(-2deg); }
+    .moving { width: 65px; height: 65px; background: #2864a5; animation: move 2s infinite alternate ease-in-out; }
+    @keyframes move {
+      from { transform: translateX(0) rotate(0); }
+      to { transform: translateX(160px) rotate(180deg); }
+    }
+  .animated-box.paused{animation-play-state:paused!important}.motion-note{color:#555}
+</style>
+</head>
+<body>
+  <h1>CSS Transform, Transition and Animation</h1>
+  <article class="card"><h2>Hover Card</h2><p>Move the pointer over this card.</p></article>
+  <p><button type="button">Hover Button</button></p>
+  <h2>Animated Box</h2><div class="moving" aria-label="Animated blue box"></div>
+
+  <section><h2>Animation Controls</h2><button type="button" onclick="document.querySelector('.animated-box').classList.toggle('paused')">Pause / Resume Animation</button></section>
+  <p class="motion-note">Hover over the card to observe the transition. The animated element uses CSS keyframes.</p>
+</body>
+</html>

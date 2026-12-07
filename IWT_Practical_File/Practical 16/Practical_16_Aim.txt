@@ -1,0 +1,41 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 16
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Develop a webpage with pseudo-classes and pseudo-elements ::before and ::after
+
+AIM
+---
+To demonstrate CSS pseudo-classes and pseudo-elements, including ::before and ::after,
+without changing the HTML content.
+
+THEORY
+------
+Pseudo-classes select elements in a particular state, such as :hover, :focus, :first-child
+and :nth-child(). Pseudo-elements style a specific part of an element or insert generated
+content. ::before and ::after insert content before or after an element's content.
+
+PROCEDURE
+---------
+Save as pseudo.html.
+
+CODE EXPLANATION
+----------------
+Pseudo-classes apply styles when an element is in a state or position, such as hover, focus
+or first-child. Pseudo-elements ::before and ::after generate decorative content before or
+after an element's content without adding extra HTML nodes. These can be used for markers,
+labels and decorative symbols. Generated content is generally decorative and should not
+replace meaningful text.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_16.html
+
+HOW TO RUN
+----------
+Open Practical_16.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

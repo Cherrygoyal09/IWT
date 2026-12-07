@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Event Page - Test and Optimization</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+    header { background: darkblue; color: white; text-align: center; padding: 20px; }
+    main { max-width: 900px; margin: 0 auto; padding: 20px; }
+    footer { background: darkblue; color: white; text-align: center; padding: 15px; }
+    /* Responsive media */
+    img, video {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <header><h1>College Event 2026</h1></header>
+  <main>
+    <h2>Event Banner</h2>
+    <picture>
+      <source srcset="event-banner.webp" type="image/webp">
+      <img src="event-banner.jpg" alt="College event banner"
+           loading="lazy" width="800" height="450">
+    </picture>
+    <p>The banner uses the picture element so the browser can choose WebP where supported, with a JPEG fallback. Resize the window to test responsive behaviour.</p>
+  </main>
+  <footer><p>&copy; 2026 College Event Website</p></footer>
+</body>
+</html>

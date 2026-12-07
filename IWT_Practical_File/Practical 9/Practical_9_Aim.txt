@@ -1,0 +1,42 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 9
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Create a college/student portal webpage with navigation, content sections, buttons, forms
+and feedback messages using basic UI/UX principles
+
+AIM
+---
+To create a student portal with clear navigation, organized content, buttons, a form and a
+feedback message while applying basic UI/UX principles.
+
+THEORY
+------
+A usable interface should have clear labels, consistent spacing, readable text, predictable
+navigation and visible feedback. The example uses a small JavaScript handler to show a
+confirmation message; it does not send data to a server.
+
+PROCEDURE
+---------
+Save as portal.html and open it in a browser.
+
+CODE EXPLANATION
+----------------
+The portal is organized into a header, navigation, main content sections and footer. CSS
+rules establish consistent colors, spacing, readable layout and form control appearance. The
+notice button calls a JavaScript function that updates the notice area. The form's submit
+handler prevents a real page reload and displays demo feedback in a status area. This
+example does not store or transmit form data to a server.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_9.html
+
+HOW TO RUN
+----------
+Open Practical_9.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

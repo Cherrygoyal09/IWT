@@ -1,0 +1,42 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 15
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Create a responsive news portal webpage using viewport units, relative units, breakpoints
+and media queries
+
+AIM
+---
+To create a responsive news webpage using viewport and relative units, breakpoints and media
+queries for mobile, tablet and desktop screens.
+
+THEORY
+------
+Responsive design adapts a page to different screen sizes. The viewport meta tag sets the
+layout viewport. Relative units such as %, rem, vw and max-width help flexible sizing. Media
+queries apply CSS rules at selected breakpoints.
+
+PROCEDURE
+---------
+Save as news.html and resize the browser window or use device emulation in Developer Tools.
+
+CODE EXPLANATION
+----------------
+Responsive design uses flexible dimensions and media queries to adapt the news layout.
+Relative units such as rem, percent and viewport units scale more naturally than fixed
+pixel-only sizing. A breakpoint changes layout when the viewport becomes narrower, so the
+main news content and sidebar can stack on mobile. The viewport metadata ensures the page
+uses the device width instead of a desktop-width virtual viewport.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_15.html
+
+HOW TO RUN
+----------
+Open Practical_15.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

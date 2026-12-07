@@ -1,0 +1,41 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 17
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Develop a website using CSS transforms, transitions and keyframe animations
+
+AIM
+---
+To apply CSS transforms, transitions and keyframe animations to webpage elements such as
+images, buttons and cards.
+
+THEORY
+------
+transform changes an element's visual position, rotation or scale. transition animates a
+property change over a specified duration. @keyframes defines stages of an animation, which
+can be applied using animation-name and animation-duration.
+
+PROCEDURE
+---------
+Save as animation.html.
+
+CODE EXPLANATION
+----------------
+Transform changes an element's appearance by translating, rotating or scaling it without
+changing normal document flow. Transition animates a property change smoothly when the state
+changes, such as on hover. Keyframes define an animation sequence and animation properties
+control duration, iteration and timing. The demo combines hover effects with a repeating
+animation.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_17.html
+
+HOW TO RUN
+----------
+Open Practical_17.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

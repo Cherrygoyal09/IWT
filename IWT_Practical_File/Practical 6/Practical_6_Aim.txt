@@ -1,0 +1,41 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 6
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Create an HTML5 student registration form using different form controls
+
+AIM
+---
+To create an online student registration form using text fields, password fields, radio
+buttons, checkboxes, dropdown lists, text areas and buttons.
+
+THEORY
+------
+The form element collects user input. Labels identify controls. Input types include text,
+password, email and radio. Checkboxes allow multiple selections; select creates a dropdown;
+textarea accepts longer text; buttons submit or reset the form.
+
+PROCEDURE
+---------
+Save as registration.html and open it in a browser.
+
+CODE EXPLANATION
+----------------
+The form collects student details. Text input accepts a name, password input masks
+characters, email input supports email-shaped input, radio buttons allow one choice from a
+shared group, checkboxes allow multiple choices, select creates a dropdown and textarea
+accepts longer text. Labels are associated with controls through matching for and id
+attributes. Submit sends the form according to its action; reset clears entered values.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_6.html
+
+HOW TO RUN
+----------
+Open Practical_6.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

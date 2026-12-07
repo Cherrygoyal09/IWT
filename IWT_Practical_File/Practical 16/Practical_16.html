@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo Classes and Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 25px; }
+    a:hover { color: crimson; }
+    a:focus { outline: 2px solid orange; }
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { background: #eef3f8; }
+    h1::before { content: "★ "; color: goldenrod; }
+    h1::after { content: " ★"; color: goldenrod; }
+    .notice::before { content: "Notice: "; font-weight: bold; color: #b42318; }
+    .notice::after { content: " ✓"; color: green; }
+  .demo li:hover{background:#e9f3ff}.demo li:first-child::after{content:" (first item)";color:#28704c}.demo a:focus{outline:3px solid orange}.demo{padding:14px;border:1px solid #ddd}
+</style>
+</head>
+<body>
+  <h1>Campus Links</h1>
+  <p><a href="https://www.chitkara.edu.in/">Visit University Website</a></p>
+  <h2>Important Items</h2>
+  <ul><li>Registration</li><li>Timetable</li><li>Examination</li><li>Results</li></ul>
+  <p class="notice">Check the portal for updated information.</p>
+
+  <section class="demo"><h2>More Pseudo-class States</h2><ul><li>Hover over a list item to highlight it.</li><li>Use Tab to focus the link and observe focus styling.</li><li>The first item has a special marker.</li></ul><a href="#">Sample Focusable Link</a></section>
+</body>
+</html>

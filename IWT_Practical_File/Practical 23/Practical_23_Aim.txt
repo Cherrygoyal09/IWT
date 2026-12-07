@@ -1,0 +1,52 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 23
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Maintain the deployed website by updating content, checking broken links, validating
+HTML/CSS, accessibility and responsive behavior
+
+AIM
+---
+To maintain a deployed website by updating content, checking links, validating HTML and CSS,
+and verifying accessibility and responsive behavior.
+
+THEORY
+------
+Website maintenance keeps a deployed site accurate and usable. After updating files, test
+internal and external links, check the HTML and CSS validators, inspect images and
+alternative text, navigate using a keyboard and test multiple screen widths. Commit and push
+changes to the configured deployment branch so the hosted site can update.
+
+PROCEDURE
+---------
+1. Open the website repository and identify the page or asset to update.
+2. Edit the content and save the changes.
+3. Check internal and external links and correct any broken destinations.
+4. Validate HTML and CSS using the W3C validators.
+5. Check headings, labels, alternative text, keyboard focus and form controls.
+6. Test the website at mobile, tablet and desktop widths.
+7. Commit and push the changes to the GitHub Pages source branch.
+8. Open the deployed URL and verify that the updated content is visible.
+
+CODE EXPLANATION
+----------------
+Maintenance keeps a deployed site reliable after launch. Content should be updated
+carefully, internal and external links checked, HTML and CSS validated, images verified with
+alternative text, and layouts retested at different viewport sizes. The checklist records
+completed tasks and makes maintenance repeatable. After changes are committed and deployed,
+confirm the live site reflects the updated files.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_23.html
+
+HOW TO RUN
+----------
+Open Practical_23.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+
+Note: the practical file lists the checklist items only; Practical_23.html presents them as a simple runnable page.

@@ -1,0 +1,42 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 2
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Create a basic HTML5 webpage for a personal profile demonstrating document structure,
+headings, paragraphs, text formatting, comments and hyperlinks
+
+AIM
+---
+To create a personal profile webpage using the basic HTML5 elements and text-formatting
+tags.
+
+THEORY
+------
+HTML5 documents use a standard structure: <!DOCTYPE html>, html, head and body. Headings
+describe content hierarchy; paragraphs contain text; formatting elements emphasize content;
+comments are ignored by the browser; hyperlinks connect pages or resources.
+
+PROCEDURE
+---------
+Save the following code as profile.html and open it in a web browser.
+
+CODE EXPLANATION
+----------------
+The webpage begins with the HTML5 doctype declaration, followed by the root html element.
+The head contains metadata and the browser-tab title, while the body contains visible
+content. Heading tags create a hierarchy, paragraph tags group sentences, strong and em add
+semantic emphasis, b/i/u provide visual formatting, and the anchor element creates a
+hyperlink. The comment is part of the source code but is not displayed on the page.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_2.html
+
+HOW TO RUN
+----------
+Open Practical_2.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

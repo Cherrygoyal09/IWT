@@ -1,0 +1,47 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 24
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap,
+testing, optimization and deployment techniques as a mini project
+
+AIM
+---
+To develop and deploy a responsive college information website by integrating HTML5, CSS3,
+Bootstrap, testing, optimization and deployment techniques.
+
+THEORY
+------
+This mini project combines semantic HTML5 structure, responsive CSS, Bootstrap components,
+accessible form controls and deployment. The sample is a single-page college information
+website. Its form is a front-end demonstration; a backend service is required to store
+submitted data.
+
+PROCEDURE
+---------
+Save as index.html. Open it in a browser with internet access for Bootstrap. Test at desktop
+and mobile widths, then deploy the file and its resources using the GitHub Pages procedure
+in Experiment 22.
+
+CODE EXPLANATION
+----------------
+The mini-project combines the concepts from earlier experiments into a responsive college
+website. Semantic HTML organizes the page, CSS controls visual design and responsive layout,
+Bootstrap provides reusable components, and accessible labels and navigation improve
+usability. Testing at desktop and mobile widths verifies the layout. Deployment publishes
+the static files, while optimization reduces unnecessary resources and improves loading
+experience.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_24.html
+
+HOW TO RUN
+----------
+Open Practical_24.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+Bootstrap is loaded from a CDN, so an internet connection is required.

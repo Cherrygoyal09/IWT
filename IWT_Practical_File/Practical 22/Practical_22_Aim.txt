@@ -1,0 +1,51 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 22
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Deploy a tested and optimized static website on GitHub Pages
+
+AIM
+---
+To publish a tested static website using GitHub Pages by creating a repository, uploading
+website files and configuring deployment.
+
+THEORY
+------
+GitHub Pages hosts static websites from a GitHub repository. A typical site contains
+index.html and supporting CSS, JavaScript and image files. The repository's Pages settings
+specify the source branch and folder. The published URL is provided by GitHub after
+deployment.
+
+PROCEDURE
+---------
+1. Sign in to GitHub and create a new repository (for example, college-website).
+2. Add index.html and all required CSS, JavaScript and image files.
+3. Ensure the homepage is named index.html and file paths use correct letter case.
+4. Open the repository's Settings and select Pages.
+5. Under Build and deployment, choose Deploy from a branch.
+6. Select the main branch and root folder, then save.
+7. Wait for the deployment to finish and open the published URL shown in Pages settings.
+8. Test the published website and check that all assets and links work.
+
+CODE EXPLANATION
+----------------
+GitHub Pages hosts static website files directly from a repository. The homepage should be
+named index.html, with CSS, JavaScript and images stored in the repository using correct
+relative paths. The repository's Pages settings select the deployment source and branch or
+folder. After publishing, GitHub provides the website URL. This is static hosting and does
+not run a server-side database or backend code.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_22.html
+
+HOW TO RUN
+----------
+Open Practical_22.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+
+Note: this practical is carried out on github.com (create repository > upload index.html > Settings > Pages). The HTML here is the minimal index.html to be deployed. The live GitHub Pages URL must be added after you deploy it from your own GitHub account.

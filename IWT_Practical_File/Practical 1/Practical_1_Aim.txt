@@ -1,0 +1,57 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 1
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser
+Developer Tools
+
+AIM
+---
+To understand client–server architecture and observe HTTP requests and responses using
+browser developer tools.
+
+THEORY
+------
+Client–server architecture is a model in which a client (usually a web browser) requests
+resources or services from a server. The server processes the request and sends a response.
+HTTP is a request–response protocol. A request commonly contains a method (GET/POST), URL,
+headers and sometimes a body. A response contains a status code, headers and the requested
+content.
+
+PROCEDURE
+---------
+1. Open Google Chrome or Microsoft Edge.
+2. Visit https://example.com.
+3. Press F12 or Ctrl+Shift+I to open Developer Tools.
+4. Select the Network tab and enable Preserve log if available.
+5. Reload the webpage.
+6. Select the document request and inspect Request URL, Request Method, Status Code, Request
+Headers and Response Headers.
+7. Open the Response or Preview tab to view the returned HTML.
+8. Visit another page or click a link and observe the additional requests.
+
+CODE EXPLANATION
+----------------
+This observation-based experiment demonstrates how a browser communicates with a web server.
+The browser acts as the client and sends an HTTP request for a resource. The server
+processes that request and returns an HTTP response containing a status code, headers and
+content. In Developer Tools, the Network panel is used to inspect the request method, URL,
+status, headers and response body. A successful request commonly returns a 200 OK status,
+but the exact values depend on the website and network.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_1.html
+
+HOW TO RUN
+----------
+Open Practical_1.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+
+Note: the button sends a request to https://jsonplaceholder.typicode.com/posts/1, so internet access is needed. Open Developer Tools (F12) > Network tab, click the button and inspect the request and response.
+
+Note: the practical file describes an observation-only experiment (no program). Practical_1.html is a small page that records the example observation; the real task is done in the browser Developer Tools (F12 > Network).

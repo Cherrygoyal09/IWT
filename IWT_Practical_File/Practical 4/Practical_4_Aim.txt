@@ -1,0 +1,42 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 4
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Develop a course information webpage using lists, nested lists, tables, hyperlinks and
+navigation links
+
+AIM
+---
+To create a course information webpage demonstrating ordered lists, unordered and nested
+lists, tables, hyperlinks and in-page navigation.
+
+THEORY
+------
+An ordered list (ol) numbers items, while an unordered list (ul) uses bullets. Lists can be
+nested. Tables organize related data into rows and columns using table, tr, th and td.
+Anchor links can navigate to another page or an element identified by an id.
+
+PROCEDURE
+---------
+Save the code as courses.html.
+
+CODE EXPLANATION
+----------------
+The ordered list presents subjects in a numbered sequence. A nested unordered list groups
+programming languages under the Programming item. The table organizes course information
+into columns; th cells identify the column headings and td cells contain values. The
+navigation anchors link to sections within the same page, while the final hyperlink opens
+the university website in another tab.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_4.html
+
+HOW TO RUN
+----------
+Open Practical_4.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

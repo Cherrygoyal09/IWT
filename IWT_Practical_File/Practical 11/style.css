@@ -1,0 +1,11 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f5f9;
+  margin: 2rem;
+}
+.external-note {
+  color: #7b2cbf;
+  font-size: 18px;
+  line-height: 1.5;
+}

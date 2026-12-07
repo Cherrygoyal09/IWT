@@ -1,0 +1,47 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 11
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Create a webpage and style it using inline, internal and external CSS, demonstrating
+selectors, colors, units, typography and text styling
+
+AIM
+---
+To demonstrate inline, internal and external CSS and apply selectors, colors, measurement
+units, typography and text styling.
+
+THEORY
+------
+Inline CSS is written in an element's style attribute. Internal CSS is placed inside a style
+element in the document head. External CSS is stored in a separate .css file and linked
+using link. When rules conflict, the cascade, specificity and source order determine the
+applied style.
+
+PROCEDURE
+---------
+Create index.html and style.css in the same folder. The inline style is in the HTML;
+internal CSS is in the style element; external CSS is in style.css.
+
+CODE EXPLANATION
+----------------
+The page demonstrates three ways to apply CSS. Inline CSS styles a single element through
+its style attribute. Internal CSS is written inside the style element and affects matching
+elements on the page. External CSS is stored in a separate stylesheet and connected using
+link. The example intentionally uses different colors and text sizes so each method can be
+identified in the browser.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_11.html
+  - style.css
+
+HOW TO RUN
+----------
+Open Practical_11.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+
+Note: the external stylesheet is style.css (keep it in the same folder as the HTML file).

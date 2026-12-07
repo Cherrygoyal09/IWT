@@ -1,0 +1,52 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 20
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Identify and correct webpage alignment, link, HTML and CSS errors using Browser Developer
+Tools and validate corrected code
+
+AIM
+---
+To identify and correct common HTML and CSS errors using browser developer tools and
+validate the corrected webpage.
+
+THEORY
+------
+Browser Developer Tools help inspect the DOM, computed styles, console messages and network
+requests. Common problems include missing closing tags, incorrect selectors, invalid CSS
+declarations, wrong file paths and broken hyperlinks. HTML and CSS validators can be used
+after corrections.
+
+PROCEDURE
+---------
+1. Open the sample page in a browser and press F12.
+2. Inspect the misaligned element using the Elements/Inspector panel.
+3. Check the Console and Network tabs for errors.
+4. Correct the HTML/CSS in the source file.
+5. Check that links point to valid destinations.
+6. Validate the corrected HTML at https://validator.w3.org/ and CSS at
+https://jigsaw.w3.org/css-validator/.
+
+CODE EXPLANATION
+----------------
+Developer Tools help diagnose layout and code errors. The Elements or Inspector panel shows
+the rendered DOM and allows temporary style inspection. The Console reports JavaScript and
+resource errors. Network shows requested files and their response status. A validation
+workflow is to reproduce the issue, inspect the element and computed styles, identify the
+faulty rule or markup, correct it, then reload and retest links and layout.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_20.html
+  - Practical_20_faulty.html
+
+HOW TO RUN
+----------
+Open Practical_20.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
+
+Note: Practical_20.html is the corrected version from the practical file. Practical_20_faulty.html is a sample page with deliberate errors (wrong closing tag, unclosed tags, broken links, layout problems) added so the before/after debugging can be demonstrated.

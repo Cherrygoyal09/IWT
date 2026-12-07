@@ -1,0 +1,42 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 13
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Design a product/service card layout using margins, padding, borders, backgrounds, width,
+height and box-sizing
+
+AIM
+---
+To design a product card and demonstrate the CSS box model using margin, padding, border,
+background, width, height and box-sizing.
+
+THEORY
+------
+The CSS box model consists of content, padding, border and margin. With content-box,
+declared width applies to content only. With border-box, declared width includes content,
+padding and border, making sizing easier to manage.
+
+PROCEDURE
+---------
+Save as card.html.
+
+CODE EXPLANATION
+----------------
+The product card demonstrates the CSS box model. Content is the actual text or visual item,
+padding creates space inside the border, border surrounds the padded content, and margin
+creates space outside the card. Width and min-height define the card dimensions. box-
+sizing:border-box includes padding and border in the declared width, simplifying sizing. The
+card is centered using auto horizontal margins.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_13.html
+
+HOW TO RUN
+----------
+Open Practical_13.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).

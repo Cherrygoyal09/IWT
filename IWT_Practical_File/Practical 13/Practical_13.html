@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Card</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f4f4; }
+    .card {
+      width: 280px; min-height: 300px;
+      margin: 40px auto; padding: 20px;
+      border: 2px solid #ccd5df; border-radius: 12px;
+      background: white; text-align: center;
+    }
+    .product-image {
+      height: 110px; background: #e8eef7;
+      display: grid; place-items: center; font-size: 48px;
+    }
+    .price { color: #176b3a; font-weight: bold; }
+    button { padding: 10px 18px; border: 0; background: #17365d; color: white; }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <div class="product-image" aria-label="Laptop illustration">💻</div>
+    <h2>Student Laptop</h2>
+    <p>Lightweight laptop for study and projects.</p>
+    <p class="price">₹45,000</p>
+    <button type="button">View Details</button>
+  </article>
+
+  <p class="features"><b>Features:</b></p>
+  <ul><li>Portable design</li><li>Suitable for online classes</li><li>Battery backup</li></ul>
+  <p><button type="button" onclick="alert('Product details demo')">More Information</button></p>
+</body>
+</html>

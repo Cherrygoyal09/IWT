@@ -1,0 +1,44 @@
+==============================================================================
+INTRODUCTION TO WEB TECHNOLOGIES (26CSE0106)  -  PRACTICAL 10
+==============================================================================
+Submitted by : Cherry Goyal | Roll No: 2610990693 | Group: G10
+Submitted to : Dr. Abhishek Khanna, Associate Professor, CSE
+Institute    : Chitkara University School of Engineering and Technology, Punjab
+
+TITLE
+-----
+Improve the college/student webpage using semantic elements, labels, alternative text,
+accessible controls and keyboard-friendly navigation
+
+AIM
+---
+To improve webpage accessibility through semantic HTML, meaningful labels, alternative text,
+accessible form controls and keyboard-friendly navigation.
+
+THEORY
+------
+Accessibility helps people use a webpage with different devices and assistive technologies.
+Use semantic landmarks, descriptive link text, associated labels, meaningful image alt text,
+visible focus styles and appropriate status messages. Native controls are generally keyboard
+accessible.
+
+PROCEDURE
+---------
+Save as accessible-portal.html and use Tab, Shift+Tab and Enter to test keyboard navigation.
+
+CODE EXPLANATION
+----------------
+Accessibility features help users navigate and understand the interface. A skip link lets
+keyboard users bypass repeated navigation and move directly to main content. Semantic
+landmarks help assistive technology identify regions. The image alt text communicates the
+image's purpose, labels identify form fields, and focus styles make the currently selected
+control visible. The status region communicates feedback to assistive technology.
+
+FILES IN THIS FOLDER
+--------------------
+  - Practical_10.html
+  - campus.jpg  (sample placeholder file - replace with your own)
+
+HOW TO RUN
+----------
+Open Practical_10.html in a web browser (double-click it, or right-click > Open with > Chrome/Edge).
